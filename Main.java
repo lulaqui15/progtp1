@@ -22,8 +22,10 @@ public class Main {
         est1.calcularPromedio(); // Calcula el promedio del estudiante
 
         // Se agregan los miembros a la universidad
-        uni.agregarMiembro(prof1);  
+        uni.agregarMiembro(prof1);
+          
         uni.agregarMiembro(est1);
+
         uni.agregarMiembro(est2);
         
 
