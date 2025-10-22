@@ -28,7 +28,7 @@ public class Main {
         
 
         // Se muestran todos los miembros de la universidad
-        System.out.println("=== LISTA DE MIEMBROS DE LA UNIVERSIDAD ===");
+        System.out.println("===  LISTA DE MIEMBROS DE LA UNIVERSIDAD  ===");
         uni.listarMiembros();
     }
 }
