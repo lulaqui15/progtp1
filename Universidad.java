@@ -3,10 +3,10 @@ public class Universidad {
     
     private String nombre;             
     private String direccion;          
-    private MiembroUniversidad[] miembros; // Arreglo que guarda profesores y estudiantes
+    private MiembroUniversidad[] miembros; 
     private int cantidadMiembros;       
 
-    // Constructor: inicializa la universidad con nombre y dirección
+
     public Universidad(String nombre, String direccion) {
         this.nombre = nombre;
         this.direccion = direccion;
@@ -14,23 +14,23 @@ public class Universidad {
         this.cantidadMiembros = 0;                   
     }
 
-    // Método para agregar profesores o estudiantes al arreglo
+
     public void agregarMiembro(MiembroUniversidad miembro) {
         if (cantidadMiembros < miembros.length) {
-            miembros[cantidadMiembros] = miembro; // guarda el miembro en el arreglo
-            cantidadMiembros++;                   // aumenta el contador
+            miembros[cantidadMiembros] = miembro; 
+            cantidadMiembros++;                   
         } else {
             System.out.println("No se pueden agregar más miembros.");
         }
     }
 
-    // Muestra todos los miembros de la universidad
+
     public void listarMiembros() {
         for (int i = 0; i < cantidadMiembros; i++) {
-            // Uso los métodos de la interfaz MiembroUniversidad
+
             System.out.println(
                 "Miembro " + (i + 1) + ": " +
-                miembros[i].obtenerRol() +          // muestra si es Estudiante o Profesor
+                miembros[i].obtenerRol() +         
                 " - Información: " + miembros[i].obtenerInformacion()
             );
         }
